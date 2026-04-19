@@ -1,0 +1,6 @@
+---
+pid: 16380
+cwd: |
+  C:\Users\manis
+---
+PS C:\Users\manis>
